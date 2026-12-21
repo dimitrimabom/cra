@@ -83,7 +83,7 @@ public enum FolderShareLink {
     public static func picked(_ items: [SidebarItem], children: (UUID) -> [SidebarItem] = { _ in [] }) -> Folder {
         let nodes: [Node] = items.compactMap { item in
             if item.isFolder {
-                let inner = nodes(under: item.id, children: children)
+                let inner = FolderShareLink.nodes(under: item.id, children: children)
                 return inner.isEmpty ? nil : .folder(title: clip(item.title ?? "") ?? "Folder", items: inner)
             }
             guard let tab = item.tab, let url = webURL(CleanURL.withoutTrackers(tab.liveItemURL ?? tab.url)) else { return nil }

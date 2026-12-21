@@ -18,6 +18,10 @@ final class RelativeDateTimeFormatter {
     var unitsStyle: UnitsStyle = .full
     var dateTimeStyle: DateTimeStyle = .numeric
 
+    func localizedString(fromTimeInterval interval: TimeInterval) -> String {
+        localizedString(for: Date(timeIntervalSinceReferenceDate: interval), relativeTo: Date(timeIntervalSinceReferenceDate: 0))
+    }
+
     func localizedString(for date: Date, relativeTo reference: Date) -> String {
         let seconds = Int(date.timeIntervalSince(reference).rounded())
         let magnitude = abs(seconds)

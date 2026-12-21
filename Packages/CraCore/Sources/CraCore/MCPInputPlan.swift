@@ -31,11 +31,11 @@ public enum MCPInputPlan {
         let control = CGPoint(x: midX - shiftX, y: midY + shiftY)
         return (1...steps).map { index in
             let fraction = Double(index) / Double(steps)
-            let t = fraction * fraction * (3 - 2 * fraction)
-            let u = 1 - t
-            return Move(point: CGPoint(x: u * u * start.x + 2 * u * t * control.x + t * t * end.x,
-                                       y: u * u * start.y + 2 * u * t * control.y + t * t * end.y),
-                        delay: duration / Double(steps))
+            let t = CGFloat(fraction * fraction * (3 - 2 * fraction))
+            let u: CGFloat = 1 - t
+            let x: CGFloat = u * u * start.x + 2 * u * t * control.x + t * t * end.x
+            let y: CGFloat = u * u * start.y + 2 * u * t * control.y + t * t * end.y
+            return Move(point: CGPoint(x: x, y: y), delay: duration / Double(steps))
         }
     }
 

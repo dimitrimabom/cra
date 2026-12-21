@@ -507,7 +507,7 @@ public enum ProtectedVideoHandoff {
     private static func cookies(fromProtocolAnswer json: String, now: Date, keeps: (String) -> Bool) -> [HTTPCookie] {
         guard let root = try? JSONSerialization.jsonObject(with: Data(json.utf8)) as? [String: Any],
               let list = root["cookies"] as? [[String: Any]] else { return [] }
-        return list.compactMap { c in
+        return list.compactMap { c -> HTTPCookie? in
             guard let name = c["name"] as? String, !name.isEmpty, let value = c["value"] as? String,
                   let domain = (c["domain"] as? String)?.lowercased(), c["partitionKey"] == nil else { return nil }
             let host = domain.hasPrefix(".") ? String(domain.dropFirst()) : domain
