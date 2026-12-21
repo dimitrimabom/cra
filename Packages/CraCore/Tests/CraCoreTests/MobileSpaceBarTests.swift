@@ -2,6 +2,7 @@ import CraCore
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 
 /// The Spaces sheet's bar of icons (issue #885): it scrolls when the icons don't fit, so the sheet

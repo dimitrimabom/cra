@@ -2,6 +2,7 @@ import CraCore
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 
 /// A new Little Window opens in the middle of its screen, a step down and right for each other one on screen (#1871).

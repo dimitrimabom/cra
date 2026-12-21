@@ -2,6 +2,7 @@ import CraCore
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 
 /// Power saving mode drops the shadow of a see-through window only (#1068).

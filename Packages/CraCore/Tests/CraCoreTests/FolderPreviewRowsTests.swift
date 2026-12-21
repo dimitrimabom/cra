@@ -2,6 +2,7 @@ import CraCore
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 
 struct FolderPreviewRowsTests {

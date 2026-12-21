@@ -2,6 +2,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 
 /// Where an extension's popup opens without a button: Arc's window corner (#1703).

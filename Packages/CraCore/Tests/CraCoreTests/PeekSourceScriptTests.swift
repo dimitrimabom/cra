@@ -1,6 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
+import Foundation
 import Testing
 #if canImport(JavaScriptCore)
 import JavaScriptCore
