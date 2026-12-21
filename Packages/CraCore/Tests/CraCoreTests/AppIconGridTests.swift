@@ -1,3 +1,4 @@
+#if canImport(ImageIO)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -208,3 +209,4 @@ struct AppIconGridTests {
         return maxX < 0 ? nil : CGRect(x: minX, y: minY, width: maxX - minX + 1, height: maxY - minY + 1)
     }
 }
+#endif
