@@ -219,6 +219,7 @@ public enum LibraryRailIcons {
     ///
     /// The insides go down first and the lines over them, as in Arc's animations. A piece hides the
     /// lines of the pieces behind it (with its `gap` around it), never their insides.
+#if canImport(CoreGraphics)
     public static func draw(_ icon: LibraryRailIcon, frame: Double, in ctx: CGContext, primary: CGColor, secondary: CGColor?) {
         let all = parts(icon)
         let solid = primary.copy(alpha: 1) ?? primary
@@ -276,6 +277,7 @@ public enum LibraryRailIcons {
             ctx.restoreGState()
         }
     }
+#endif
 
     /// The rectangle the icon's ink falls in at rest, lines included.
     public static func restBounds(_ icon: LibraryRailIcon) -> CGRect {
