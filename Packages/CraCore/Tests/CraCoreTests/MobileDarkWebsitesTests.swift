@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import CraCore
 import Foundation
 import JavaScriptCore
@@ -135,3 +136,4 @@ struct MobileDarkWebsitesTests {
         #expect(again.darkWebsites)
     }
 }
+#endif

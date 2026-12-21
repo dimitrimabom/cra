@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import Testing
 #if canImport(JavaScriptCore)
 import JavaScriptCore
@@ -80,3 +81,4 @@ import CraCore
     }
     #endif
 }
+#endif

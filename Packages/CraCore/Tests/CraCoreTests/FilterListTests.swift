@@ -1,3 +1,4 @@
+#if canImport(WebKit)
 import CraCore
 import Foundation
 import Testing
@@ -238,3 +239,4 @@ struct FilterListTests {
     }
     #endif
 }
+#endif

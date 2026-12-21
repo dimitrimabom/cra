@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import Testing
 import Foundation
 #if canImport(JavaScriptCore)
@@ -139,3 +140,4 @@ import JavaScriptCore
     }
     #endif
 }
+#endif

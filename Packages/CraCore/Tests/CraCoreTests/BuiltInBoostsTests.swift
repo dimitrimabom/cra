@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import CraCore
 import Foundation
 #if canImport(JavaScriptCore)
@@ -185,3 +186,4 @@ struct BuiltInBoostsTests {
     }
     #endif
 }
+#endif

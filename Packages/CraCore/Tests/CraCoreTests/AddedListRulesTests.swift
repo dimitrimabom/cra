@@ -1,3 +1,4 @@
+#if canImport(WebKit)
 import CraCore
 import Foundation
 import Testing
@@ -345,3 +346,4 @@ enum SyntheticEasyList {
         return lines.joined(separator: "\n") + "\n"
     }
 }
+#endif

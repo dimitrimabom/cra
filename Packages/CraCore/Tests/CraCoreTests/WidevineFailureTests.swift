@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import Foundation
 import Testing
 @testable import CraCore
@@ -282,3 +283,4 @@ struct WidevineFailureTests {
     }
     #endif
 }
+#endif

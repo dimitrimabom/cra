@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import CraCore
 import Foundation
 import Testing
@@ -605,3 +606,4 @@ struct ProtectedVideosTests {
     }
     #endif
 }
+#endif

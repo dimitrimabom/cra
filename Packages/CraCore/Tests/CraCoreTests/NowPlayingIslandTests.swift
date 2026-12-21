@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import Foundation
 import JavaScriptCore
 import Testing
@@ -388,3 +389,4 @@ import Testing
         #expect(paused.position == 61 && paused.duration == 166.5 && paused.paused, "the track, not the clip, once paused")
     }
 }
+#endif

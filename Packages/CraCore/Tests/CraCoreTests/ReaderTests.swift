@@ -1,3 +1,4 @@
+#if canImport(WebKit)
 import CraCore
 import Foundation
 import Testing
@@ -311,4 +312,5 @@ final class FixturePage: NSObject, WKNavigationDelegate {
         }
     }
 }
+#endif
 #endif

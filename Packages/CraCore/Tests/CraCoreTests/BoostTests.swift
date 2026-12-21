@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import CraCore
 import Foundation
 import JavaScriptCore
@@ -252,3 +253,4 @@ struct BoostScriptSiteTests {
         #expect(white.allSatisfy { abs($0 - 0.25) < 0.001 })
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(SQLite3)
 import Foundation
 import SQLite3
 import Testing
@@ -128,3 +129,4 @@ struct WholeHistoryImportTests {
         #expect(!WholeHistoryImport.finished(engineAnswer: -2), "Cra quitting: kept for the next launch")
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if canImport(JavaScriptCore)
 import CraCore
 import Foundation
 import JavaScriptCore
@@ -98,3 +99,4 @@ struct FindSelectionTests {
         #expect(FindCommand.selectionWait > 0 && FindCommand.selectionWait <= 0.3)
     }
 }
+#endif
