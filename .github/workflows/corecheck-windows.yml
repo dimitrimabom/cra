@@ -1,0 +1,29 @@
+name: CraCore on Windows (experiment)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [windows-corecheck]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: compnerd/gha-setup-swift@main
+        with:
+          branch: swift-6.1-release
+          tag: 6.1-RELEASE
+      - name: Swift version
+        run: swift --version
+      - name: Build CraCore
+        shell: pwsh
+        run: |
+          swift build --package-path Packages/CraCore 2>&1 | Tee-Object -FilePath build.log
+          exit $LASTEXITCODE
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
