@@ -15,9 +15,9 @@ private func isBooleanNumber(_ object: AnyObject) -> Bool {
 
 /// Foundation bridges JSON booleans and numbers to NSNumber; CoreFoundation tells them apart by type ID.
 /// Without it, a boolean NSNumber is told by its Objective-C type code.
-func CFBooleanGetTypeID() -> CFTypeID { 1 }
-func CFGetTypeID(_ object: CFTypeRef) -> CFTypeID { isBooleanNumber(object) ? 1 : 0 }
-func CFNumberIsFloatType(_ number: NSNumber) -> Bool {
+public func CFBooleanGetTypeID() -> CFTypeID { 1 }
+public func CFGetTypeID(_ object: CFTypeRef) -> CFTypeID { isBooleanNumber(object) ? 1 : 0 }
+public func CFNumberIsFloatType(_ number: NSNumber) -> Bool {
     let type = String(cString: number.objCType)
     return type == "f" || type == "d"
 }

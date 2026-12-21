@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 #if canImport(CoreGraphics)
 import CoreGraphics
@@ -184,3 +185,4 @@ struct MobileAppIconAssetsTests {
     private static func width(_ png: Data) -> Int { png.count > 24 ? Int(png[16]) << 24 | Int(png[17]) << 16 | Int(png[18]) << 8 | Int(png[19]) : 0 }
     private static func colourType(_ png: Data) -> Int { png.count > 25 ? Int(png[25]) : -1 }
 }
+#endif

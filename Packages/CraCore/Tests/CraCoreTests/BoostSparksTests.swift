@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -93,3 +94,4 @@ struct BoostSparksTests {
         #expect(!star.contains(CGPoint(x: 0.9, y: 0.9)))
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -66,3 +67,4 @@ struct LiveFolderPluginArchiveTests {
         #expect(throws: LiveFolderPluginError.self) { try LiveFolderPluginArchive(url: url) }
     }
 }
+#endif

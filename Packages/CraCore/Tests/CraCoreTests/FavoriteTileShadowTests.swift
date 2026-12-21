@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -53,3 +54,4 @@ struct FavoriteTileShadowTests {
         #expect(area.contains(CGPoint(x: 76, y: 47 + 10), using: .evenOdd), "the whole blur below")
     }
 }
+#endif

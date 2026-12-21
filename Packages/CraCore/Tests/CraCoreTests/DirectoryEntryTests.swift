@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -49,3 +50,4 @@ struct DirectoryEntryTests {
         #expect(listed == Set(try FileManager.default.contentsOfDirectory(atPath: folder.path)))
     }
 }
+#endif

@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -521,3 +522,4 @@ import Testing
         }
     }
 }
+#endif

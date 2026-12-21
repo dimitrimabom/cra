@@ -16,6 +16,11 @@ extension HTTPCookiePropertyKey {
     static let sameSitePolicy = HTTPCookiePropertyKey("SameSite")
 }
 
+// MARK: Memory
+
+/// There is no autorelease pool off Apple platforms; the body just runs.
+public func autoreleasepool<T>(invoking body: () throws -> T) rethrows -> T { try body() }
+
 // MARK: Relative dates
 
 /// The English forms of Foundation's RelativeDateTimeFormatter that Cra uses ("5 minutes ago",
@@ -61,13 +66,13 @@ final class RelativeDateTimeFormatter {
 // MARK: NSData compression (raw deflate, which is what Apple's .zlib is)
 
 extension NSData {
-    enum CompressionAlgorithm { case zlib }
+    public enum CompressionAlgorithm { case zlib }
 
-    func compressed(using algorithm: CompressionAlgorithm) throws -> NSData {
+    public func compressed(using algorithm: CompressionAlgorithm) throws -> NSData {
         NSData(data: RawDeflate.compress(Data(referencing: self)))
     }
 
-    func decompressed(using algorithm: CompressionAlgorithm) throws -> NSData {
+    public func decompressed(using algorithm: CompressionAlgorithm) throws -> NSData {
         NSData(data: try RawDeflate.decompress(Data(referencing: self)))
     }
 }

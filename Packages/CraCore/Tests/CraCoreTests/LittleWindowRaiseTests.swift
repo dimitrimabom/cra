@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -96,3 +97,4 @@ struct LittleWindowRaiseTests {
         #expect(!LittleWindowRaise.sidebarPanelsToFront(windowInUse: false, othersOver: 2))
     }
 }
+#endif

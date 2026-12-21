@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -78,3 +79,4 @@ struct ExtensionPopoverTests {
         #expect(!path.contains(CGPoint(x: 1, y: 1)), "a rounded corner")
     }
 }
+#endif

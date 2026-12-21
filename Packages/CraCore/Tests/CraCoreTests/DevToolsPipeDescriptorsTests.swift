@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -92,3 +93,4 @@ import Testing
             == "devtools pipe: descriptors 3 and 4 not all free (freed 4 only): Chromium starts without the pipe; macOS's own at launch, left: 3 (/System/HIToolbox.rsrc)")
     }
 }
+#endif

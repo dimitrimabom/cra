@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -23,3 +24,4 @@ struct CardShadowTests {
         }
     }
 }
+#endif

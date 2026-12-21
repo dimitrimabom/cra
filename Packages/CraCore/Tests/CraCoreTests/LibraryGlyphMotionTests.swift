@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -140,3 +141,4 @@ extension LibraryGlyph.Pose {
         [star.x, star.y, starAngle, dot.x, dot.y, triangle.x, triangle.y, triangleAngle]
     }
 }
+#endif

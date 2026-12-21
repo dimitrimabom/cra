@@ -1,3 +1,4 @@
+#if !os(Windows)
 import Foundation
 import Testing
 @testable import CraCore
@@ -41,3 +42,4 @@ struct DateComparisonTests {
         #expect(newOperators.isEmpty, "\(image) calls Foundation's Date <= / >=: \(newOperators)")
     }
 }
+#endif

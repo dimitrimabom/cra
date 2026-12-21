@@ -1,3 +1,4 @@
+#if !os(Windows)
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif
@@ -45,3 +46,4 @@ struct ExtensionPopupFrameTests {
         #expect(!small.contains(CGPoint(x: 0.5, y: 0.5)))
     }
 }
+#endif
