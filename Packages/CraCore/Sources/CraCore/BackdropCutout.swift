@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where a see-through window's behind-window blur can be left out (#1402). A Space with a translucent theme lays

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where one of Chromium's windows for a page sits: a tab-modal dialog (alert, confirm, prompt,

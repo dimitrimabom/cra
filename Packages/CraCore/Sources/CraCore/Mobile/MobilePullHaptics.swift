@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The ticks a page gives while it is pulled down to reload (`MobileSwipe.pullToRefreshDistance`).

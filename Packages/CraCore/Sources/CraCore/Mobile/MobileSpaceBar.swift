@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The bar of Space icons along the bottom of the Spaces sheet (#885). Arc Search measures

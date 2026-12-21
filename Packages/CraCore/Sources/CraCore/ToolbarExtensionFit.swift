@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// How many pinned extensions the toolbar hides so the address keeps its whole width. Arc

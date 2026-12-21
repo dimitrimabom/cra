@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// A sidebar tab dragged out of the window and let go where no Cra window is (GitHub #219).

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The soft shadow of a see-through card drawn in the browser window (the find bar, Ask on Page's card; #1927).

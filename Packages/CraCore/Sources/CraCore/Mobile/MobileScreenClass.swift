@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// What kind of screen the iPhone app is on, for the layouts that differ (#866). The open iPhone Duo (951 × 669 pt) is

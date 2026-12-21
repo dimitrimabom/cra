@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// On the Chromium engine a page's own view (WebContentsViewCocoa) sits in Cra's container for it, which Cra sizes

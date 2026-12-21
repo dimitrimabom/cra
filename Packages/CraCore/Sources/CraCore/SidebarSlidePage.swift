@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// An embedded page's frames in the window during a ⌘S slide; it should not move while its card does.

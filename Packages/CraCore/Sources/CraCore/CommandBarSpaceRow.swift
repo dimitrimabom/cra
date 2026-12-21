@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Arc's command bar row for a space: "Focus on" and the space in a pill, its icon then its name, after the arrow tile

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Arc Search 1.49's first-run coach mark over the search sheet (Victor's recording, 1:21):

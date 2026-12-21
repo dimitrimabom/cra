@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The find bar's ✕, ▼ and ▲ as Arc draws its ✕ (Arc 1.176.1, measured 9 Dec 2026 in a live Arc on example.com):

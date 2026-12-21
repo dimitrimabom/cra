@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The Peek's favicon on a favorite tile (#381), as it comes and goes in Arc (#1767, measured frame by frame on giladgd's

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The type and the trailing arrow on Arc's command bar (#1759, giladgd: Arc's ⌘T bar and Cra's side by side, 16 Dec

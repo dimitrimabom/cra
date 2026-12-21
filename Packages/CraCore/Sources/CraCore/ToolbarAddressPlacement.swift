@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where the normal toolbar's address sits (GitHub #1357): centred on the bar, as Arc centres it on the window

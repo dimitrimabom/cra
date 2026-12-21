@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Arc's handle between a page and its docked DevTools (GitHub #1762): a 10 pt strip with a 6 pt dot in its middle, easy

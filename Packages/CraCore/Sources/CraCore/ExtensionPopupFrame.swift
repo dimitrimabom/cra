@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The titled window Cra puts around an extension's popup (Arc's BrowserExtensionWindow, #701): the

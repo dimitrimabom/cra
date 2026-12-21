@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where the find bar sits over the focused page, and Ask on Page's card, which takes its place.

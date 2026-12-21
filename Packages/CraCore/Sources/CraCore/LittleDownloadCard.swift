@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Little Arc's download card (#1928, cysazi's video of Arc beside Cra): a download started in a Little Window shows,

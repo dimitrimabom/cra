@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where Arc's toast (ShinyToast in the app) sits: 8 pt below the top of the page and 9 pt in from its right

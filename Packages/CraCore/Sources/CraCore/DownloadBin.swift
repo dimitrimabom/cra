@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The download indicator over the sidebar's Library button (Arc 1.175's DownloadProgressBadge in BaseHomeComponents,

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// How tall a sidebar list's document is: its rows, then Arc's ~121 pt of empty space after the last one, and never

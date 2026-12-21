@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The sidebar's rows hold still under a drag, as Arc's do (#1760, giladgd's recordings of Arc and Cra side by side):

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where New Window (⌘N), New Incognito Window (⇧⌘N), Blank Window (⌃⌘N) and Open Link in New

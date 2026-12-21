@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where a new page's window is first shown (GitHub #354). Every page is a Chromium window of its

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// What a press on the Picture in Picture window does (issue #134): a drag from its middle moves

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Chrome's bubbles that hang from its toolbar: the device chooser of WebUSB, WebHID, Web Serial, MIDI and

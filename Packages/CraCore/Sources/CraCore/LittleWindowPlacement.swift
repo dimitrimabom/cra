@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where a new Little Window opens: in the middle of the screen it opens on, as Little Arc does, and 24 pt down and right

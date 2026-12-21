@@ -1,3 +1,6 @@
+#if canImport(FoundationXML)
+import FoundationXML
+#endif
 import Foundation
 
 /// Which releases a Mac updates to (GitHub #476). New takes each release the day it ships; Stable takes a release

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The iPhone Duo's rail (#1682): where iOS reports the status column as a safe area down one

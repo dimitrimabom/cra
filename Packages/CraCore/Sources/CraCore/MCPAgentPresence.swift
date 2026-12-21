@@ -1,6 +1,8 @@
 import Foundation
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// What Cra shows while an MCP agent works in a tab ("the cursor is the face", 17 Nov 2026): a

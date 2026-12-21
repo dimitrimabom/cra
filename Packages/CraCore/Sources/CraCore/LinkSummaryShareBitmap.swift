@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Copy as Image remains 3x, with at most 16 MB of RGBA pixel storage.

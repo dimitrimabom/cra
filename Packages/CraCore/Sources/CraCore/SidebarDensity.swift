@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Discussions #637, not in Arc: the "Compact tabs" switch Cra 0.1.60 shipped, still written to settings.json

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Whether a view's hover shade belongs on, read from where the pointer is rather than from the last mouseEntered or

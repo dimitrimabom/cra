@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Folder cards (GitHub #971, after Dia), Cra's own and off by default (Settings ▸ Tabs ▸ Sidebar ▸ "Open folders on

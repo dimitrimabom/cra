@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// How Settings' member card answers the pointer, as Arc 1.176.0's membership card does. Measured on a recording of

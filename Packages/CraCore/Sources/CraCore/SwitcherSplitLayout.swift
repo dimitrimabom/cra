@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// A split's card in the tab switcher (#554), measured on Arc 1.172 (18 Nov 2026, 2× capture):

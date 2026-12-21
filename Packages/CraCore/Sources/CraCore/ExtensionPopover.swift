@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// How an extension's popup shows (Settings ▸ Extensions ▸ Popups, `AppSettings.extensionPopupsAttachedToIcon`).

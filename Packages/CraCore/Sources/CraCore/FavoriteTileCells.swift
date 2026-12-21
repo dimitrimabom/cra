@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// A favorite's tile split into a cell per pane (Arc: AppItem.childItems), and the site icon in each cell, in the tile's

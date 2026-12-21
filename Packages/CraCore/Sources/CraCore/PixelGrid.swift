@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Device pixels for small pictures drawn in the middle of something (#1763). A 16 pt favicon centred in a favorite tile

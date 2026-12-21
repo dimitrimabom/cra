@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The trailing shortcut hint offered on the command bar's input row ("Search YouTube  Tab" or

@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The rows of a folder's preview (Arc 1.171, docs/arc-reverse-engineering.md "Folder previews"):

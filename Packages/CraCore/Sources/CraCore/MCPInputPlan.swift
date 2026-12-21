@@ -1,6 +1,8 @@
 import Foundation
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Human pacing is data, so bounds and endpoints can be tested without a real clock.

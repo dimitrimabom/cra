@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The floating sidebar while a sheet hangs on its browser window (Delete Live Folder's confirmation, a share warning).

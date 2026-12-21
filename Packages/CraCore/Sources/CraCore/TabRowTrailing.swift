@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// The trailing end of a tab's sidebar row: its controls (a peek badge, the unread

@@ -1,3 +1,6 @@
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 import Foundation
 
 /// One page of a mixed site that moved to WebKit for the video it plays (`MixedMediaSite`). The

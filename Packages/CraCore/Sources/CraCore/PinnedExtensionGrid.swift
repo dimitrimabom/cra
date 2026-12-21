@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Where pinned extensions go while the toolbar is hidden: Arc 1.171 takes them out of the URL

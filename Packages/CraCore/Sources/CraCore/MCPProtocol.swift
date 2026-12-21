@@ -4,6 +4,8 @@ import CoreFoundation
 #endif
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// MCP's stdio JSON-RPC envelope and the tools exposed by the running browser.

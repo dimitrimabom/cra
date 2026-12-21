@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Whether a mouse-entered or mouse-moved over a list counts as hover. A list that opens or

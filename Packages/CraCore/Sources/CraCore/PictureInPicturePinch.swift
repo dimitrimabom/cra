@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// A two-finger pinch on the Picture in Picture window resizes it, as Arc's does (#534): fingers

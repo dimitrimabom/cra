@@ -1,5 +1,7 @@
 #if canImport(CoreGraphics)
 import CoreGraphics
+#else
+import Foundation
 #endif
 
 /// Find in page as Arc draws it (Arc's bar in giladgd's pictures on #1812, measured 17 Dec 2026, 1 pt to a pixel):
