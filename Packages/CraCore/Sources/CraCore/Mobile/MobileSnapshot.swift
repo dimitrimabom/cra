@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The pictures that stand in for tabs: in the tab button, and on a flick's cards.

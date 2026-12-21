@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What keeps the floating sidebar out whatever the pointer does: something it opened that lies beside

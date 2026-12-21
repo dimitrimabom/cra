@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// An extension's toolbar badge (chrome.action.setBadgeText) as Arc draws it: Chromium's

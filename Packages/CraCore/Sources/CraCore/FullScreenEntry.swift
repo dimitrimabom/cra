@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// One window's way into full screen when Cra asks for it: a new window from one in full screen (#528), or one that

@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// What Cra shows while an MCP agent works in a tab ("the cursor is the face", 17 Nov 2026): a
 /// little face marks the tab's sidebar row or its favorite's tile, Cra's toast leads with it and

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Moving the focus between a split's panes by direction (Focus Pane Left, Right, Up and Down, ⌃⌘ and an arrow; not in

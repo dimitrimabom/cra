@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A window's four corner radii, or anything else given per corner (#1819, not in Arc; Victor 18 Dec). Up to macOS 26

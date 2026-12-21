@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The tab button's two cards and the tab row, Cra's own (asked for on Nov 29; Arc Search's button just fades): the

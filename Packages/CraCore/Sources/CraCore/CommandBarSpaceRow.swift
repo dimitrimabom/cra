@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Arc's command bar row for a space: "Focus on" and the space in a pill, its icon then its name, after the arrow tile
 /// where other rows have their icon (Arc's "Focus on <space>"; measured on Arc 1.176.0's 2x capture in PR #911, 28 Nov

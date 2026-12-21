@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The window a screenshot app takes when it captures "the window under the pointer" (#346).
 ///

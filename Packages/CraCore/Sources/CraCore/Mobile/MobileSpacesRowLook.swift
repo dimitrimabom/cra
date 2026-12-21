@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 extension MobileSpaces {
     /// A row of the Mac's sidebar on the phone's Spaces sheet, as Arc Search drew its synced Spaces. First measured on

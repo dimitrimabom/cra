@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The page card's stand-in fill: the page's colour where the page will be, shown until the page window paints
 /// (a tab restored, slept or not loaded yet) and under it afterwards.

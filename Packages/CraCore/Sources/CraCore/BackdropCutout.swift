@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where a see-through window's behind-window blur can be left out (#1402). A Space with a translucent theme lays
 /// the blur under the whole window, though a page card's opaque fill hides it everywhere but in the margins, the

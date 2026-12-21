@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// How far the blue outline Mission Control draws round a window reaches past it (#1693). Mission Control takes a window
 /// and the windows attached to it as one, so an attached window that reaches past its parent grows the outline by as

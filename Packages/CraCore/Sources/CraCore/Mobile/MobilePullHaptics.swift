@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The ticks a page gives while it is pulled down to reload (`MobileSwipe.pullToRefreshDistance`).
 /// They begin faint at 24 pt, strengthen with each 2 pt of pull, and stop at the refresh line:

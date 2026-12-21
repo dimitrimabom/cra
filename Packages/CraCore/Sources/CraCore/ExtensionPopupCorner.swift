@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Where an extension's popup opens when no button was pressed for it: its keyboard shortcut, or its "Extension: <name>"

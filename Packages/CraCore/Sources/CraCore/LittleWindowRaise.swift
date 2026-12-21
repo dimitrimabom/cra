@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A window in the window server's list (CGWindowListCopyWindowInfo, front to back).

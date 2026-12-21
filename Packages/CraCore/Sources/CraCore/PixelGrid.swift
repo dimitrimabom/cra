@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Device pixels for small pictures drawn in the middle of something (#1763). A 16 pt favicon centred in a favorite tile
 /// that sits at a fractional point (a 1x display, a sidebar width that doesn't divide evenly) lands between pixels and

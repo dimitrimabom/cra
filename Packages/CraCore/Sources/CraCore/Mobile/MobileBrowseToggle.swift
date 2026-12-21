@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The floating two-part switch on a Browse for Me page and on a search engine's results: Browse

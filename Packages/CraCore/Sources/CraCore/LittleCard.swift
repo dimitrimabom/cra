@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's Little Arc as ⌥⌘N opens it: a compact card that is only the command bar, at the top right

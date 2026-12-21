@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The floating sidebar while a sheet hangs on its browser window (Delete Live Folder's confirmation, a share warning).
 /// Arc's sidebar is part of its window, so the dim macOS lays over a window under a sheet covers it too, and its rows

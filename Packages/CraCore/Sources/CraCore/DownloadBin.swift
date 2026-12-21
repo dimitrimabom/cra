@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The download indicator over the sidebar's Library button (Arc 1.175's DownloadProgressBadge in BaseHomeComponents,
 /// #1172). Measured on the reporter's recording of Arc (2x, a 5 GB download, a light space): while the download runs

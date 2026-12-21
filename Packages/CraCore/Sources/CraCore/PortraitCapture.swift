@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's Capture in Portrait Mode (GitHub #1295), measured on Arc 1.176.1 on 7 Dec 2026 (an offline Arc on a fake

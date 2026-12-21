@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// How many pinned extensions the toolbar hides so the address keeps its whole width. Arc
 /// 1.171's toolbar works out `numberOfExtensionsThatFit` (with `urlDomainHasRoom`) and drops

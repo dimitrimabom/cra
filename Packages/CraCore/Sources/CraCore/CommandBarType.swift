@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The type and the trailing arrow on Arc's command bar (#1759, giladgd: Arc's ⌘T bar and Cra's side by side, 16 Dec
 /// 2026, both captured at one pixel a point, the same rows: "Cra - Free, open-source Arc replacement for macOS",

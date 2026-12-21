@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's site controls button while a Boost is on for the page (GitHub #1769, @giladgd's two recordings of Arc at 1x):

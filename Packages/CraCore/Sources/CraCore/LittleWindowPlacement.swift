@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where a new Little Window opens: in the middle of the screen it opens on, as Little Arc does, and 24 pt down and right
 /// for each other Little Window already on screen, so a second one doesn't hide the first. Arc keeps a Little Arc's size

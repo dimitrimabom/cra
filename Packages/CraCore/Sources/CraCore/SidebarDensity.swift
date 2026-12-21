@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Discussions #637, not in Arc: the "Compact tabs" switch Cra 0.1.60 shipped, still written to settings.json
 /// (`sidebarDensity`) so an older Cra reading a newer file keeps the rows close. The Tab height slider

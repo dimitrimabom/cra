@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// A two-finger pinch on the Picture in Picture window resizes it, as Arc's does (#534): fingers
 /// apart make it larger, together smaller, smoothly and in the video's shape, inside the same

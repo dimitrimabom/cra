@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The space being made in Arc's "Create a Space" page (Arc 1.173.1, 18 Nov 2026: a 2x still, a

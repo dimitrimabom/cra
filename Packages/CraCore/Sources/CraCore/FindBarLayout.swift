@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Find in page as Arc draws it (Arc's bar in giladgd's pictures on #1812, measured 17 Dec 2026, 1 pt to a pixel):
 /// a 300 × 32 pt card with no border, a shadow under it, the field's text, the arrows and the ✕ all centred on its

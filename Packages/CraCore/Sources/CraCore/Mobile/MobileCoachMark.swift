@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Arc Search 1.49's first-run coach mark over the search sheet (Victor's recording, 1:21):
 /// "Tap *Browse for Me* / for a faster answer" above the field, and a thin purple-to-pink line

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Settings ▸ Tabs ▸ "Hide the toolbar until the pointer reaches the top of the page" (not in Arc;

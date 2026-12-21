@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The iPhone Duo's rail (#1682): where iOS reports the status column as a safe area down one
 /// side only, Cra's controls stand in a rail of that width beside it, the whole screen tall, and

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The rows of a folder's preview (Arc 1.171, docs/arc-reverse-engineering.md "Folder previews"):
 /// the first 4 pt under the search field's hairline, one every 45 pt, scrolling past six.

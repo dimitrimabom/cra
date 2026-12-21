@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The menu a long press on a link opens. Arc Search's help centre ("How Do I Open Links in New

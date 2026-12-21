@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A tab dragged from the sidebar onto the page makes a split where it is let go, as in Arc

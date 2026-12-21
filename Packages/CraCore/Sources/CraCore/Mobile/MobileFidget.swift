@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc Search's easter egg: the logo on the empty home screen spins like a fidget spinner when

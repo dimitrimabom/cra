@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The scrubber on the Picture in Picture window, as in Arc 1.172: a 5 pt capsule along the
 /// bottom, white over white 30 %, that shows how far the video is and seeks on a drag. A drag

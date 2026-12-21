@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where the loading bar goes and which ink it takes (GitHub #548).
 ///

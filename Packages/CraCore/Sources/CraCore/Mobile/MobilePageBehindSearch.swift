@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// How the page sits behind the search sheet: pushed back as a card whose top edge is under the

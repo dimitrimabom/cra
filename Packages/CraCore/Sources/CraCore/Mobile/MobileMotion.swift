@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The iPhone app's springs, fitted to Arc Search's footage (30 frames a second, docs/ios.md).

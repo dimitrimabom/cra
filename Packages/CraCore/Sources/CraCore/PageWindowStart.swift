@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where a new page's window is first shown (GitHub #354). Every page is a Chromium window of its
 /// own, which Chromium shows before Cra lays it over the window the page is for. Left to Chromium

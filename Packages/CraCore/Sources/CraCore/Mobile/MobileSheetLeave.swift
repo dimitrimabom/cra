@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What the screen does once something is chosen in the search sheet, from Arc Search and Cra recorded at 60 fps on

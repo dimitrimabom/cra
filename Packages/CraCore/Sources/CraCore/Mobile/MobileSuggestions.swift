@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The rows under the iPhone app's search field: what was typed, pages the phone knows that

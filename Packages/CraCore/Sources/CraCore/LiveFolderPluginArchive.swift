@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(Darwin)
 import Darwin
+#endif
 
 // Unpacks with /usr/bin/unzip, so it exists on the Mac only; the iOS app has no plugins.
 #if os(macOS)

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The short show before the onboarding cover the first time Cra opens (GitHub #1877), as Arc's welcome screen

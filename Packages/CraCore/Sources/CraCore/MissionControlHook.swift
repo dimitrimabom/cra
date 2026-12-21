@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// `cra://debug?missionControl=open|close`, the #698 scenario's hook.

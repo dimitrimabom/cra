@@ -1,5 +1,7 @@
 import CraCore
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Testing
 
 /// #1693: Mission Control's blue outline ran 35-70 px outside a Cra window (0.1.71, macOS 27.3), as the window the shadow

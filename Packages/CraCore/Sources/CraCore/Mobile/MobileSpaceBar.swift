@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The bar of Space icons along the bottom of the Spaces sheet (#885). Arc Search measures
 /// (Victor's screenshots of 1.49): 34 pt icons, 29 pt apart, centred in the bar. When they don't

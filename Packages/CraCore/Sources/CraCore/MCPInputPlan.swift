@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Human pacing is data, so bounds and endpoints can be tested without a real clock.
 public enum MCPInputPlan {

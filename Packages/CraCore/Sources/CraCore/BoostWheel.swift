@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc 1.172.2's Boost colour wheel (BoostsEditor.ColorPicker: HueRingBackdrop, DraggablePuck,

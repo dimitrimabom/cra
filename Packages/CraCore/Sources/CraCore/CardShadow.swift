@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The soft shadow of a see-through card drawn in the browser window (the find bar, Ask on Page's card; #1927).
 public enum CardShadow {

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's LittleBrowserMoveMenu: the Little Window's "Open in" menu (its ⌄ and ⇧⌘O), a "Search

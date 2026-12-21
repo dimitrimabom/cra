@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Whether a view's hover shade belongs on, read from where the pointer is rather than from the last mouseEntered or
 /// mouseExited AppKit sent (GitHub #1546). AppKit sends neither when the view moves under a resting pointer (the sidebar

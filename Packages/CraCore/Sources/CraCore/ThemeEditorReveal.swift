@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// How Arc's theme editor (Edit Theme Color…) comes in: it grows and fades in together from where it was opened,

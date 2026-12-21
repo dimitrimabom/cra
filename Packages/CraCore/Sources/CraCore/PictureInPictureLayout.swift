@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Where Arc's Picture in Picture window opens, and how its hover controls are laid out.

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Chrome's bubbles that hang from its toolbar: the device chooser of WebUSB, WebHID, Web Serial, MIDI and
 /// Bluetooth ("<site> wants to connect"), "Save password?", "Update password?". Chrome anchors each to its

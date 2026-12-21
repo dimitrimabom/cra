@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The corners of the card a Cra dialog draws in its sheet (GitHub #753). The sheet is macOS's own window, with its
 /// light background and 1 pt edge, and the card covers it. Arc's cards round at 16–24 pt, which macOS 26's sheets

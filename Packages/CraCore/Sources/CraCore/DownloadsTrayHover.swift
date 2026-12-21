@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where the pointer keeps the downloads list open. The list stands at the bottom of the tab list
 /// and opens from a hover on the Library button in the dock below it, but the now-playing cards and

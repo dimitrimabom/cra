@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A page closed so that it may ask first, as Chrome's ⌘W closes a tab: its `beforeunload` runs, and when it

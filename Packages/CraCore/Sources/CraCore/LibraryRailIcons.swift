@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The six pages of the Library's rail, each with an icon of two colours that plays once when its page

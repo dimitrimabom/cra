@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What Arc Search 1.49 says about its blockers on the page itself (Victor's recording, 1:59 and

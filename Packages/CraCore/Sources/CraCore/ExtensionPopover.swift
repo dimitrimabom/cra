@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// How an extension's popup shows (Settings ▸ Extensions ▸ Popups, `AppSettings.extensionPopupsAttachedToIcon`).
 /// Arc's is a small titled window under the toolbar that can be dragged away (ExtensionPopupWindow). Attached to

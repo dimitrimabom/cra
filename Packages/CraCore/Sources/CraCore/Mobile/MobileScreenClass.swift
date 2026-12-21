@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// What kind of screen the iPhone app is on, for the layouts that differ (#866). The open iPhone Duo (951 × 669 pt) is
 /// an iPhone with a screen the size of a small iPad, which Arc Search never had: Victor's call (27 Nov 2026) was to treat

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Little Arc's download card (#1928, cysazi's video of Arc beside Cra): a download started in a Little Window shows,
 /// over the page's bottom left corner, a dark card with the download's row as Library ▸ Downloads lists it, Arc's

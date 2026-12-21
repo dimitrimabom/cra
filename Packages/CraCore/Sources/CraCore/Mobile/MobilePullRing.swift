@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The ring that fills as a page is pulled down to reload: it sits in the status band and stays

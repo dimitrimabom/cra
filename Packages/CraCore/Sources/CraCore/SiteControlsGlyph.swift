@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's site controls glyph, on the button that comes up over the sidebar's address field (GitHub #1742, @giladgd's

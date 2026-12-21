@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The sidebar's rows hold still under a drag, as Arc's do (#1760, giladgd's recordings of Arc and Cra side by side):
 /// in Arc the rows stay where they are and the insertion line shows where the drop lands; they move only once it is

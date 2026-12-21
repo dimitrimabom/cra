@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Dia's card beside a sidebar tab (Settings ▸ Tabs ▸ "Tab card on hover", `AppSettings.tabHoverCard`): Cra's own, not

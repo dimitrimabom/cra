@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's Capture (⇧⌘2): the page dims and greys, the part about to be captured stays in colour,

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Which side of the window the sidebar docks on (GitHub #464, not in Arc: Arc's sidebar is

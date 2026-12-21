@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Arc's image editor for a capture (Capture ▸ Edit, `EaselUI.ModalImageEditor`; Arc 1.174 measured live on
 /// 26 Nov 2026 at 2x, #851): the page goes dark under a black veil, the capture shows in a card in the middle, a

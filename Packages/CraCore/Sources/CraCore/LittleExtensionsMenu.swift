@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Arc's Little Arc extensions menu (LittleBrowser.State.MenuType.extensions, #1157): the puzzle piece in the

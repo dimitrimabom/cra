@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// How long Cra watches for an extension popup's window to frame it under its button (ExtensionActions,

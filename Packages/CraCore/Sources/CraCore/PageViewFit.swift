@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// On the Chromium engine a page's own view (WebContentsViewCocoa) sits in Cra's container for it, which Cra sizes
 /// to the card's page area. The view follows the container by autoresizing, which keeps whatever offset it has:

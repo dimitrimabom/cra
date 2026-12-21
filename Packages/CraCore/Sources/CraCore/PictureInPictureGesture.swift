@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// What a press on the Picture in Picture window does (issue #134): a drag from its middle moves
 /// the window, a drag from an edge or corner resizes it with the video's aspect ratio, and a

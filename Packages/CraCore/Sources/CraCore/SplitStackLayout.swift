@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A split whose panes sit in stacks (`SplitData.stacks`): Links ▸ Split View ▸ "Stack panes in a split"

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 @testable import CraCore
 import Foundation
 import Testing

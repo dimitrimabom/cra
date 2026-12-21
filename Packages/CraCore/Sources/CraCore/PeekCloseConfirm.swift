@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What asked a Peek to close: Arc 1.173.1's `ModalControllerAction.DismissMechanism`.

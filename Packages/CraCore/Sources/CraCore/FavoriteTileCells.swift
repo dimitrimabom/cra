@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// A favorite's tile split into a cell per pane (Arc: AppItem.childItems), and the site icon in each cell, in the tile's
 /// own coordinates (y down, as the tile lays out). The app draws the tile from these (FavoriteTileMetrics); the agent's

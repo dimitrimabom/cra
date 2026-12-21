@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Switching spaces with a mouse wheel over the sidebar (issue #93). macOS turns Shift + wheel

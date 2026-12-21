@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Where Arc's Peek card and its buttons go in a browser window (y up, as in AppKit).

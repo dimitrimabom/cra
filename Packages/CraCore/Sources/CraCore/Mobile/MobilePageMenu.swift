@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The sheet behind the bar's up arrow (Arc Search calls it Tab Controls), in Arc Search 1.49's

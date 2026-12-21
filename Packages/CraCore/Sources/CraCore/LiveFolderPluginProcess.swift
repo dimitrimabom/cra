@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(Darwin)
 import Darwin
+#endif
 
 public struct LiveFolderPluginRequest: Codable, Sendable {
     public let url: String

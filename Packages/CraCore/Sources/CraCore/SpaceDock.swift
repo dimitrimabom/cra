@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What one space's cell in the sidebar's dock draws (Arc: SidebarDockIconType).

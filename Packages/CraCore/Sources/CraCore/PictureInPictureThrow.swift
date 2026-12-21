@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// A two-finger swipe on the Picture in Picture window (Arc: the window follows the fingers; let

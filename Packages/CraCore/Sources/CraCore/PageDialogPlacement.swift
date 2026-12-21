@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where one of Chromium's windows for a page sits: a tab-modal dialog (alert, confirm, prompt,
 /// "Leave site?", the HTTP sign-in prompt, the screen-share picker, passkeys), a bubble (a device

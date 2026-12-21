@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// A split's card in the tab switcher (#554), measured on Arc 1.172 (18 Nov 2026, 2× capture):
 /// the thumbnail's rectangle becomes a dark frame and each pane's own thumbnail sits in it, 4 pt

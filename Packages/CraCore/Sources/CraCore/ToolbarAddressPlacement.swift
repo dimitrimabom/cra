@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where the normal toolbar's address sits (GitHub #1357): centred on the bar, as Arc centres it on the window
 /// whatever buttons are at either end (the reporter's Arc and Cra at the same 806 pt window, 7 Dec 2026). Cra centred

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// When the page's view is given a new frame. The frame the chrome works out and the one the view
 /// hands back can differ in their last bits (32.202173681612734 against 32.202173681612749): setting

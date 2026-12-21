@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// What the sidebar's list scrolls into view by itself, and how far (SpaceListView). Arc 1.171 brings the row that

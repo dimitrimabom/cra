@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// Swiping into the Library: past the first space two fingers pull the Library in from the left,

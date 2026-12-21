@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The find bar's ✕, ▼ and ▲ as Arc draws its ✕ (Arc 1.176.1, measured 9 Dec 2026 in a live Arc on example.com):
 /// a 26 pt square around the glyph that takes the click and the hover, 3 pt in from the bar's trailing edge, and

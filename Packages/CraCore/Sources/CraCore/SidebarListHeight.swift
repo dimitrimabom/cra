@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// How tall a sidebar list's document is: its rows, then Arc's ~121 pt of empty space after the last one, and never
 /// shorter than the list itself, so the empty space below a short list still takes drops and clicks. Arc's legacy

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Where a space's favorite tiles go in a grid `width` points wide (the sidebar less 8 pt each side).
 ///

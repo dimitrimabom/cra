@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// The Peek's favicon on a favorite tile (#381), as it comes and goes in Arc (#1767, measured frame by frame on giladgd's
 /// recordings, 17 Dec 2026). In: it starts at the tile's middle, a tenth of its size and clear, and springs out to its

@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 import Foundation
 
 /// The marks Discussion #1123 (Toni Biočić) proposed for where an agent works, each behind its own setting in

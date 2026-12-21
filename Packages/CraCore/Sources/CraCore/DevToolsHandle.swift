@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// Arc's handle between a page and its docked DevTools (GitHub #1762): a 10 pt strip with a 6 pt dot in its middle, easy
 /// to grab, where Chrome's frontend has only its 1 pt divider. Measured on Arc 1.177 at 2x (16 Dec 2026), DevTools docked

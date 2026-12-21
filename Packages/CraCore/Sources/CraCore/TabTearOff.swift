@@ -1,4 +1,6 @@
+#if canImport(CoreGraphics)
 import CoreGraphics
+#endif
 
 /// A sidebar tab dragged out of the window and let go where no Cra window is (GitHub #219).
 /// Arc 1.172 (6 Nov 2026, offline copy, real drags): the tab leaves its space and opens alone in
