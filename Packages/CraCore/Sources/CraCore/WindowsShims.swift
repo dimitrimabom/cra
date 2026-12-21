@@ -1,10 +1,20 @@
 import Foundation
+#if canImport(FoundationNetworking)
+import FoundationNetworking
+#endif
 
 // What Foundation and the C library give on Apple platforms and Windows leaves out: a relative date
 // formatter, NSData's raw deflate, and the IP address parsers. Compiled on Windows only; on Apple
 // platforms (and Linux, where Foundation has them) this file adds nothing.
 
 #if os(Windows)
+
+// MARK: Cookies
+
+extension HTTPCookiePropertyKey {
+    /// The key Apple's HTTPCookie reads a cookie's SameSite attribute from.
+    static let sameSitePolicy = HTTPCookiePropertyKey("SameSite")
+}
 
 // MARK: Relative dates
 
