@@ -28,7 +28,9 @@ struct ArcHabitsImportTests {
     /// CFBoolean.
     static func fixture() throws -> [String: Any] {
         let url = try #require(Bundle.module.url(forResource: "arc-preferences", withExtension: "plist", subdirectory: "Fixtures"))
-        return try #require(NSDictionary(contentsOf: url) as? [String: Any])
+        let loaded: NSDictionary? = NSDictionary(contentsOf: url)
+        let dictionary: [String: Any]? = loaded as? [String: Any]
+        return try #require(dictionary)
     }
 
     /// Preferences written inline, for what the fixture doesn't hold: a value of another type under a switch's key, as

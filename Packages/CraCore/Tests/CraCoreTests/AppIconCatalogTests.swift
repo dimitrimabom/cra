@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -288,3 +289,4 @@ struct AppIconCatalogTests {
         return (process.terminationStatus, String(decoding: data, as: UTF8.self))
     }
 }
+#endif
