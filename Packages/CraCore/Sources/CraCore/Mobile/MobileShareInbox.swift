@@ -154,8 +154,7 @@ public struct MobileShareInbox: Codable, Equatable {
     public static func update<T>(in folder: URL, _ change: (inout MobileShareInbox) -> T) -> T? {
         let file = folder.appendingPathComponent(fileName)
         var result: T?
-        var error: NSError?
-        NSFileCoordinator().coordinate(writingItemAt: file, options: [], error: &error) { url in
+        func apply(_ url: URL) {
             var inbox = (try? Data(contentsOf: url)).flatMap { try? JSONDecoder.inbox.decode(MobileShareInbox.self, from: $0) } ?? MobileShareInbox()
             let before = inbox
             result = change(&inbox)
@@ -163,6 +162,12 @@ public struct MobileShareInbox: Codable, Equatable {
             try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
             try? data.write(to: url, options: .atomic)
         }
+        #if os(Windows)
+        apply(file)  // no NSFileCoordinator here; the share extension is an iPhone thing
+        #else
+        var error: NSError?
+        NSFileCoordinator().coordinate(writingItemAt: file, options: [], error: &error) { url in apply(url) }
+        #endif
         return result
     }
 }

@@ -91,10 +91,18 @@ public enum MobileLoadFailure {
         guard let url = URLComponents(string: address), let scheme = url.scheme?.lowercased(), scheme != "file" else { return false }
         if let port = url.port, restrictedPorts.contains(port), !(scheme == "ftp" && (port == 21 || port == 22)) { return true }
         guard let host = url.host?.trimmingCharacters(in: CharacterSet(charactersIn: "[]")) else { return false }
+        #if os(Windows)
+        let quad = host.split(separator: ".", omittingEmptySubsequences: false)
+        if quad.count == 4, quad.allSatisfy({ !$0.isEmpty && $0.allSatisfy { $0.isASCII && $0.isNumber } }),
+           let packed = parseIPv4(host) { return packed == 0 }
+        if let bytes = parseIPv6(host) { return bytes.allSatisfy { $0 == 0 } }
+        return false
+        #else
         var v4 = in_addr(), v6 = in6_addr()
         if inet_pton(AF_INET, host, &v4) == 1 { return v4.s_addr == 0 }
         if inet_pton(AF_INET6, host, &v6) == 1 { return withUnsafeBytes(of: &v6) { $0.allSatisfy { $0 == 0 } } }
         return false
+        #endif
     }
 
     /// iOS 26.5's WebKit doesn't fail a load it refuses that way: it commits an empty about:blank,
