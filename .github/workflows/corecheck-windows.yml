@@ -21,9 +21,27 @@ jobs:
         run: |
           swift build --package-path Packages/CraCore 2>&1 | Tee-Object -FilePath build.log
           exit $LASTEXITCODE
-      - name: Upload log
+      - name: Build CraCore tests
+        id: buildtests
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          swift build --build-tests --package-path Packages/CraCore 2>&1 | Tee-Object -FilePath tests-build.log
+          exit $LASTEXITCODE
+      - name: Run CraCore tests
+        if: steps.buildtests.outcome == 'success'
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          swift test --skip-build --package-path Packages/CraCore 2>&1 | Tee-Object -FilePath tests-run.log
+          exit $LASTEXITCODE
+      - name: Upload logs
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: build-log
-          path: build.log
+          name: logs
+          path: |
+            build.log
+            tests-build.log
+            tests-run.log
+          if-no-files-found: ignore
