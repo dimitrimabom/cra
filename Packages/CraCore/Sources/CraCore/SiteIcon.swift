@@ -86,17 +86,25 @@ public enum SiteIcon {
         if name.contains(":") {
             // A resolved link-local address names its interface: fe80::1%en0.
             if let zone = name.firstIndex(of: "%") { name = String(name[..<zone]) }
+            #if os(Windows)
+            guard let b = parseIPv6(name) else { return false }
+            #else
             var v6 = in6_addr()
             guard inet_pton(AF_INET6, name, &v6) == 1 else { return false }
             let b = withUnsafeBytes(of: v6) { Array($0) }
+            #endif
             if b[0..<10].allSatisfy({ $0 == 0 }), b[10] == 0xff, b[11] == 0xff { return isLocal(v4: b[12...].reduce(0) { $0 << 8 | UInt32($1) }) }
             return b[0..<15].allSatisfy { $0 == 0 } && b[15] <= 1  // :: and ::1
                 || b[0] & 0xfe == 0xfc  // fc00::/7
                 || (b[0] == 0xfe && b[1] & 0xc0 == 0x80)  // fe80::/10
         }
-        var v4 = in_addr()
         // inet_aton also reads the short and numeric forms URLSession connects to (127.1, 2130706433).
+        #if os(Windows)
+        if let v4 = parseIPv4(name) { return isLocal(v4: v4) }
+        #else
+        var v4 = in_addr()
         if inet_aton(name, &v4) != 0 { return isLocal(v4: UInt32(bigEndian: v4.s_addr)) }
+        #endif
         return name == "localhost" || name.hasSuffix(".localhost") || name.hasSuffix(".local") || !name.contains(".")
     }
 

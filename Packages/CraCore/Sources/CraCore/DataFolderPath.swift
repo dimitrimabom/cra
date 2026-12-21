@@ -7,8 +7,12 @@ public enum DataFolderPath {
     /// `folder` with every symbolic link resolved, as realpath(3) gives it (/tmp is /private/tmp: Foundation's
     /// resolvingSymlinksInPath drops /private again); a folder that can't be resolved (not there yet) as given.
     public static func resolved(_ folder: URL) -> URL {
+        #if os(Windows)
+        return folder.resolvingSymlinksInPath()
+        #else
         guard let real = realpath(folder.path, nil) else { return folder }
         defer { free(real) }
         return URL(fileURLWithPath: String(cString: real), isDirectory: true)
+        #endif
     }
 }

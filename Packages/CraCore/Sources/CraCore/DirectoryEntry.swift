@@ -1,3 +1,4 @@
+#if canImport(Darwin)
 import Foundation
 
 /// A folder entry that `readdir` returned.
@@ -11,3 +12,4 @@ public enum DirectoryEntry {
         return String(decoding: bytes, as: UTF8.self)
     }
 }
+#endif

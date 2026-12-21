@@ -42,7 +42,11 @@ public enum SettingsMerge {
     private static func same(_ a: Any?, _ b: Any?) -> Bool {
         switch (a, b) {
         case (nil, nil): true
+        #if os(Windows)
+        case let (a?, b?): NSArray(object: a).isEqual(NSArray(object: b))
+        #else
         case let (a?, b?): (a as AnyObject).isEqual(b as AnyObject)
+        #endif
         default: false
         }
     }

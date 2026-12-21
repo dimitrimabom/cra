@@ -11,7 +11,6 @@ public struct CGVector: Equatable, Hashable, Sendable {
     public var dy: CGFloat
     public init() { dx = 0; dy = 0 }
     public init(dx: CGFloat, dy: CGFloat) { self.dx = dx; self.dy = dy }
-    public init(dx: Double, dy: Double) { self.dx = CGFloat(dx); self.dy = CGFloat(dy) }
     public static let zero = CGVector()
 }
 
@@ -58,6 +57,35 @@ public struct CGAffineTransform: Equatable, Hashable, Sendable {
 extension CGPoint {
     public func applying(_ t: CGAffineTransform) -> CGPoint {
         CGPoint(x: t.a * x + t.c * y + t.tx, y: t.b * x + t.d * y + t.ty)
+    }
+}
+
+public enum CGLineCap: Int, Sendable { case butt, round, square }
+public enum CGLineJoin: Int, Sendable { case miter, round, bevel }
+public enum CGPathFillRule: Int, Sendable { case winding, evenOdd }
+
+extension CGPath {
+    /// Not computed here: returns the path itself. Only drawing code reads the outline of a stroke.
+    public func copy(strokingWithWidth width: CGFloat, lineCap: CGLineCap, lineJoin: CGLineJoin,
+                     miterLimit: CGFloat, transform: CGAffineTransform = .identity) -> CGPath {
+        let out = CGMutablePath()
+        out.addPath(self, transform: transform)
+        return out
+    }
+
+    /// Both paths in one: the outline of their union is not computed.
+    public func union(_ other: CGPath, using rule: CGPathFillRule = .winding) -> CGPath {
+        let out = CGMutablePath()
+        out.addPath(self)
+        out.addPath(other)
+        return out
+    }
+
+    /// Not computed here: returns the path itself.
+    public func subtracting(_ other: CGPath, using rule: CGPathFillRule = .winding) -> CGPath {
+        let out = CGMutablePath()
+        out.addPath(self)
+        return out
     }
 }
 

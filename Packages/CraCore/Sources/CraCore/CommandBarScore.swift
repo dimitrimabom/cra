@@ -218,7 +218,11 @@ public enum CommandBarScore {
         if needle.count == 1 {
             found = memchr(start, Int32(nBase[0]), remaining)
         } else {
+            #if os(Windows)
+            found = Self.search(start, remaining, nBase, needle.count)
+            #else
             found = memmem(start, remaining, nBase, needle.count)
+            #endif
         }
         guard let found else { return nil }
         return UnsafeRawPointer(found) - UnsafeRawPointer(hBase)
@@ -460,3 +464,19 @@ public enum CommandBarScore {
         return max(0, 1 - Double(gaps) / Double(q.count))
     }
 }
+
+#if os(Windows)
+extension CommandBarScore {
+    /// memmem, which Windows' C library doesn't have.
+    fileprivate static func search(_ haystack: UnsafeRawPointer, _ haystackLength: Int,
+                                   _ needle: UnsafeRawPointer, _ needleLength: Int) -> UnsafeMutableRawPointer? {
+        guard needleLength > 0, haystackLength >= needleLength else { return nil }
+        var offset = 0
+        while offset <= haystackLength - needleLength {
+            if memcmp(haystack + offset, needle, needleLength) == 0 { return UnsafeMutableRawPointer(mutating: haystack + offset) }
+            offset += 1
+        }
+        return nil
+    }
+}
+#endif

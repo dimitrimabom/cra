@@ -523,8 +523,8 @@ public enum ProtectedVideoHandoff {
             if c["secure"] as? Bool == true { p[.secure] = "TRUE" }
             if c["httpOnly"] as? Bool == true { p[HTTPCookiePropertyKey("HttpOnly")] = "TRUE" }
             switch (c["sameSite"] as? String)?.lowercased() {
-            case "strict": p[.sameSitePolicy] = HTTPCookieStringPolicy.sameSiteStrict.rawValue
-            case "lax": p[.sameSitePolicy] = HTTPCookieStringPolicy.sameSiteLax.rawValue
+            case "strict": p[.sameSitePolicy] = "strict"
+            case "lax": p[.sameSitePolicy] = "lax"
             default: break
             }
             return HTTPCookie(properties: p)

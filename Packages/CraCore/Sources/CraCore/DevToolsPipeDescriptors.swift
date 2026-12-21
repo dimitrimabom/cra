@@ -1,3 +1,4 @@
+#if canImport(Darwin)
 import Foundation
 
 /// Descriptors 3 and 4, kept free for Chromium's DevTools pipe.
@@ -104,3 +105,4 @@ public enum DevToolsPipeDescriptors {
         return String(cString: buffer)
     }
 }
+#endif

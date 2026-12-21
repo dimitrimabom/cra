@@ -22,10 +22,13 @@ public enum MCPInputPlan {
     public static func movement(from start: CGPoint, to end: CGPoint, variation: Double, duration: Double) -> [Move] {
         let distance = hypot(end.x - start.x, end.y - start.y)
         let steps = max(4, Int(duration / 0.016))
-        let bend = (min(1, max(0, variation)) - 0.5) * min(40, distance * 0.1)
+        let bend = CGFloat(min(1, max(0, variation)) - 0.5) * min(40, distance * 0.1)
         let length = max(1, distance)
-        let control = CGPoint(x: (start.x + end.x) / 2 - (end.y - start.y) / length * bend,
-                              y: (start.y + end.y) / 2 + (end.x - start.x) / length * bend)
+        let midX: CGFloat = (start.x + end.x) / 2
+        let midY: CGFloat = (start.y + end.y) / 2
+        let shiftX: CGFloat = (end.y - start.y) / length * bend
+        let shiftY: CGFloat = (end.x - start.x) / length * bend
+        let control = CGPoint(x: midX - shiftX, y: midY + shiftY)
         return (1...steps).map { index in
             let fraction = Double(index) / Double(steps)
             let t = fraction * fraction * (3 - 2 * fraction)
