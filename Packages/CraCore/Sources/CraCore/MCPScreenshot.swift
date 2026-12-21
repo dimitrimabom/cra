@@ -1,4 +1,6 @@
+#if canImport(CoreFoundation)
 import CoreFoundation
+#endif
 #if canImport(CoreGraphics)
 import CoreGraphics
 #endif

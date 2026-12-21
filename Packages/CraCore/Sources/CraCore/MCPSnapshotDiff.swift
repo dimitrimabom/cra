@@ -1,4 +1,6 @@
+#if canImport(CoreFoundation)
 import CoreFoundation
+#endif
 import Foundation
 
 /// Explicit cursor-based incremental snapshot diffing (`page_snapshot` `since`) backed by a

@@ -1,4 +1,6 @@
+#if canImport(CoreFoundation)
 import CoreFoundation
+#endif
 import Foundation
 
 /// Decisions and pure-Swift formatting for `page_styles`: argument validation, CSS cascade

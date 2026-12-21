@@ -1,4 +1,6 @@
+#if canImport(CoreFoundation)
 import CoreFoundation
+#endif
 import Foundation
 
 /// Pure decisions and payload helpers for visually freezing an on-screen page while Chromium runs a

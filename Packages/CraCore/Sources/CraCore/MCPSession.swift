@@ -1,5 +1,7 @@
 import Foundation
+#if canImport(CoreFoundation)
 import CoreFoundation
+#endif
 
 /// One MCP connection's handshake and request validation, independent of browser I/O.
 @MainActor
