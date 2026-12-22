@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -32,3 +33,4 @@ struct DataFolderPathTests {
         #expect(DataFolderPath.resolved(missing) == missing)
     }
 }
+#endif

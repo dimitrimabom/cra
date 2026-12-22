@@ -9,6 +9,8 @@ jobs:
   build:
     runs-on: windows-latest
     steps:
+      - name: Keep line endings as committed
+        run: git config --global core.autocrlf false
       - uses: actions/checkout@v4
       - uses: compnerd/gha-setup-swift@main
         with:

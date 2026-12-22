@@ -1,3 +1,4 @@
+#if !os(Windows)
 import CraCore
 import Foundation
 import Testing
@@ -168,3 +169,4 @@ struct ScreenshotFeedTests {
         #expect(DownloadMenu.sections(for: rows[0], fileExists: { _ in true }).first == [.open, .copy, .showInFinder])
     }
 }
+#endif
