@@ -9,6 +9,17 @@ import FoundationNetworking
 
 #if os(Windows)
 
+// MARK: Geometry
+
+extension CGRect {
+    /// CoreGraphics' meaning: rects that only share an edge do not intersect, and a null rect never does.
+    /// swift-corelibs-foundation counts a shared edge, which made Cra see windows and tap zones overlap that don't.
+    func intersects(_ other: CGRect) -> Bool {
+        if isNull || other.isNull { return false }
+        return minX < other.maxX && other.minX < maxX && minY < other.maxY && other.minY < maxY
+    }
+}
+
 // MARK: Cookies
 
 extension HTTPCookiePropertyKey {
