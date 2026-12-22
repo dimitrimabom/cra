@@ -1,0 +1,42 @@
+name: Cra Windows app (first window)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [windows-corecheck]
+    paths:
+      - 'Windows/**'
+      - '.github/workflows/windows-app.yml'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Keep line endings as committed
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - name: Publish (self-contained, so no .NET install is needed to run it)
+        shell: pwsh
+        run: |
+          dotnet publish Windows/CraWindows/CraWindows.csproj -c Release -r win-x64 --self-contained true -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o out 2>&1 | Tee-Object -FilePath publish.log
+          exit $LASTEXITCODE
+      - name: Zip
+        if: success()
+        shell: pwsh
+        run: Compress-Archive -Path out/* -DestinationPath CraWindows-win-x64.zip
+      - name: Upload app
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: CraWindows-win-x64
+          path: CraWindows-win-x64.zip
+      - name: Upload log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: publish-log
+          path: publish.log
+          if-no-files-found: ignore

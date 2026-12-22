@@ -4,6 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches: [windows-corecheck]
+    paths-ignore:
+      - 'Windows/**'
+      - '.github/workflows/windows-app.yml'
 
 jobs:
   build:
